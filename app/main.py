@@ -16,7 +16,6 @@ def add_sidebar():
     st.sidebar.header("🧬 Cell Nuclei Measurements")
 
     data = get_clean_data()
-    
 
     slider_labels = [
         ('Radius (Mean)', 'radius_mean'),
