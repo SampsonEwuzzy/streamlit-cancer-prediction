@@ -6,9 +6,7 @@ import plotly.graph_objects as go
 import pprint
 
 def get_clean_data():
-    data = pd.read_csv(
-        "data.csv"
-    )
+    data = pd.read_csv("app\data\data.csv")
     data = data.drop(["Unnamed: 32", "id"], axis=1)
     data['diagnosis'] = data['diagnosis'].map({'M': 1, 'B': 0})
     return data
